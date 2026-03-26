@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Rosehot';
+  src: url('/fonts/Rosehot.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", sans-serif;
+    background-color: #fbf8f3;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+
+  .bg-wood-texture {
+    background-color: #2c1a11;
+    background-image: linear-gradient(
+        rgba(44, 26, 17, 0.85),
+        rgba(44, 26, 17, 0.95)
+      ),
+      url("/assets/ui/dd.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+}
+
+/* Lenis Recommended CSS */
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
